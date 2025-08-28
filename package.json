@@ -1,4 +1,4 @@
-{
+  {
   "name": "employee-directory-v2",
   "main": "server.js",
   "type": "module",
